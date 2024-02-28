@@ -21,3 +21,7 @@ shop.html
 product.html
 
 ![](https://github.com/1meza/CS351-Project-1/blob/main/Screenshot%202024-02-27%20152826.png/?raw=true)
+
+## CSS
+
+![](https://github.com/1meza/CS351-Project-1/blob/main/css-valid.png/?raw=true)
