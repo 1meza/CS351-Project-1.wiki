@@ -2,6 +2,8 @@
 
 For templates, I decided to create my own based on code examples from Bootstrap 5 documentation [1]. Bootstrap it allows me to create a responsive page so that it can be viewed on many size screens. I used bootstrap Icons as well since I wanted my nav bar to have an icon of a cart and a smiley face with glasses next to my website name [3].
 
+## Home Page
+On the home page, I used a hero example, which is a big container that introduces the customer to the website and gives a brief summary of the website [4].
 
 ## Product Pages
 There was one time when I used a template from Start Bootstrap for my e-commerce product page [2]. By using this template I was able to create many product pages. Within the product page I removed some unnecessary text and added a description accordion that opens and closes when clicked.
