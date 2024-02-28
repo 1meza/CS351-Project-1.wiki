@@ -9,8 +9,10 @@ There was one time when I used a template from Start Bootstrap for my e-commerce
 ## JavaScript Form Validation
 For This part of the project, I decided to stick with Bootstrap and add different functionalities, for instance, making the password length have a minimum of at least 6 letters in order to be an acceptable submission [5].
 
+Bootstrap Code from Documentation.
 ![bs-valid-default](https://github.com/1meza/CS351-Project-1/blob/main/bs-form-valid.png)
 
+Bootstrap code from Documentation with edits to have minimum length.
 ![bs-valid-default-edit](https://github.com/1meza/CS351-Project-1/blob/main/bs-form-valid-edit.png)
 
 
