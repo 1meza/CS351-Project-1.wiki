@@ -8,7 +8,7 @@ The Code below shows the meta tag which helps bootstrap with its responsiveness.
 
 The code below is an example of CSS from bootstrap 5. This code allows the nav bar to be expanded from a stack in mobile resolution to full screen resolution.
 
-In line
+In line 12 we use navbar-expand-sm which expands the navbar when the user resolution goes past the set breakpoint. In line 14 we use navbar-toggler which is the stack icon when the navbar gets on a small screen. Next line is line 15 which is a div that holds the collapse items such as shop and account. This creates a responsive navbar that is used for when users screen resolution passes a break point.
 
 ![](https://github.com/1meza/CS351-Project-1/blob/main/navbarcode.png)
 
