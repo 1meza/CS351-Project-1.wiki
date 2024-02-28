@@ -9,5 +9,6 @@ I created CSS to fix the font size, width, and height of images. I also imported
 ![css code](https://github.com/1meza/CS351-Project-1/blob/main/Screenshot%202024-02-27%20124839.png?raw=true)
 
 ## JavaScript
-The JavaScript used was from the example validation in Bootstrap 5.3 Docs website.
-I did not create any of my own JavaScript for this website.
+The JavaScript used was from the example validation in Bootstrap 5.3 Docs website. I ended up editing the code from the documentation to fit some requirement rules such as having a minimum of 6 characters in the password or else it will not be submitted.
+
+![bootstrap form validation edit](https://github.com/1meza/CS351-Project-1/blob/main/bs-form-valid-edit.png)
