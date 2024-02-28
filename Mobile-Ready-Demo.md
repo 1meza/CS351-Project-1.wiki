@@ -1,1 +1,19 @@
-# Mobile Ready Demo
+# Description
+
+I achieved the above by using containers, rows, and columns from Bootstrap 5. This is important since it helps change the website from being a large layout design to a small screen. This makes the website responsive to many resolutions. If I didn't use bootstrap then my page would not look good on smaller screens.
+
+# Home
+
+![home on laptop](https://github.com/1meza/CS351-Project-1/blob/main/homepage1.png/?raw=true)
+
+![home on iphone](https://github.com/1meza/CS351-Project-1/blob/main/homepageiphone.png)
+
+![home on ipad](https://github.com/1meza/CS351-Project-1/blob/main/homepageipad.png)
+
+![navbar stack](https://github.com/1meza/CS351-Project-1/blob/main/navbarstack.png)
+
+# Shop
+
+
+![shop on laptop](https://github.com/1meza/CS351-Project-1/blob/main/shop_large.png)
+
