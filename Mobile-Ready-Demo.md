@@ -17,3 +17,25 @@ I achieved the above by using containers, rows, and columns from Bootstrap 5. Th
 
 ![shop on laptop](https://github.com/1meza/CS351-Project-1/blob/main/shop_large.png)
 
+
+![shop on iphone](https://github.com/1meza/CS351-Project-1/blob/main/shopiphone.png)
+
+# Product
+
+
+![Product on Laptop](https://github.com/1meza/CS351-Project-1/blob/main/productlarge.png)
+
+
+![Product on small](https://github.com/1meza/CS351-Project-1/blob/main/productsmall.png)
+
+# Account
+
+![Account on Laptop](https://github.com/1meza/CS351-Project-1/blob/main/account%20large.png)
+
+![Account on iphone](https://github.com/1meza/CS351-Project-1/blob/main/account%20small.png)
+
+# Create Account
+
+![create Account on Laptop](https://github.com/1meza/CS351-Project-1/blob/main/createaccountlarge.png)
+
+![Create account on iphone](https://github.com/1meza/CS351-Project-1/blob/main/createaccountsmall.png)
